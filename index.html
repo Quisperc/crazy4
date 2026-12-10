@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>疯狂星期四 · V我50</title>
+<meta name="description" content="非官方粉丝致敬海报。疯狂星期四，V我50。" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    background: radial-gradient(circle at 50% 35%, #f0324b 0%, #c8102e 55%, #8d0a1e 100%);
+    color: #fff8e9;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+  }
+  body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(45deg, transparent 0 22px, rgba(255,255,255,0.035) 22px 24px);
+    pointer-events: none;
+  }
+  .poster { position: relative; z-index: 1; padding: 24px; max-width: 900px; }
+  .chicken { font-size: clamp(56px, 12vw, 110px); line-height: 1; filter: drop-shadow(0 10px 18px rgba(0,0,0,.28)); }
+  h1 {
+    font-size: clamp(46px, 11vw, 116px);
+    font-weight: 950;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin: 14px 0 6px;
+    text-shadow: 0 8px 0 rgba(0,0,0,.14), 0 18px 40px rgba(0,0,0,.28);
+  }
+  .v {
+    display: inline-block;
+    margin: 10px 0 26px;
+    padding: 6px 26px;
+    border: 5px solid #ffc857;
+    border-radius: 999px;
+    font-size: clamp(30px, 7vw, 68px);
+    font-weight: 950;
+    color: #ffc857;
+    transform: rotate(-3deg);
+    text-shadow: 0 4px 0 rgba(0,0,0,.18);
+  }
+  .tag { font-size: clamp(15px, 3vw, 22px); letter-spacing: .14em; opacity: .9; }
+  .foot {
+    position: absolute;
+    bottom: 26px;
+    left: 0; right: 0;
+    font-size: 12px;
+    line-height: 1.9;
+    opacity: .72;
+    z-index: 1;
+  }
+  .foot a { color: #ffc857; text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-height: 600px) { .chicken { font-size: 48px; } .v { margin-bottom: 14px; } }
+</style>
+</head>
+<body>
+  <main class="poster">
+    <div class="chicken" aria-hidden="true">🍗</div>
+    <h1>疯狂星期四</h1>
+    <div class="v">V 我 50</div>
+    <div class="tag">周四快乐 · 不懂的人我不解释</div>
+  </main>
+  <div class="foot">
+    非官方粉丝作品，与肯德基及百胜中国无关联；商标归权利人所有。<br />
+    活动信息以 <a href="https://www.kfc.com.cn/" target="_blank" rel="noopener noreferrer">肯德基官方渠道</a> 公示为准。
+  </div>
+</body>
+</html>
